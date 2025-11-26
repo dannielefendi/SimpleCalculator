@@ -1,0 +1,17 @@
+# Ignore Visual Studio folder
+.vs/
+
+# Build results
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+
+# Backup files
+*.log
+*.tmp
+
+# Ignore build artefacts
+*.pdb
